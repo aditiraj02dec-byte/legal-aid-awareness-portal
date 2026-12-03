@@ -189,3 +189,34 @@ button:hover {
   color: var(--muted);
   font-size: 0.9rem;
 }
+/* Mobile Navigation Toggle */
+.menu-toggle {
+  display: none;
+  background-color: var(--surface);
+  color: var(--primary-dark);
+  border: 1px solid #cbd5e1;
+  padding: 6px 12px;
+  font-size: 0.95rem;
+}
+
+.menu-toggle:hover {
+  background-color: #f1f5f9;
+}
+
+@media (max-width: 640px) {
+  .menu-toggle {
+    display: inline-block;
+  }
+
+  .top-nav {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    padding-top: 10px;
+    border-top: 1px solid var(--border);
+  }
+
+  .top-nav.is-open {
+    display: flex;
+  }
+}

@@ -10,7 +10,10 @@
   <header class="site-header">
     <div class="nav-wrap">
       <a class="brand-name" href="./index.html">Legal Aid &amp; Rights Portal</a>
-      <nav class="top-nav" aria-label="Primary Navigation">
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+        &#9776; Menu
+      </button>
+      <nav class="top-nav" id="topNav" aria-label="Primary Navigation">
         <a href="./index.html">Home</a>
         <a href="./pages/helplines.html">Helplines Directory</a>
         <a href="./pages/eligibility.html">Eligibility Checker</a>
@@ -63,5 +66,16 @@
   <footer class="site-footer">
     <p>Community Project — Legal Aid &amp; Rights Awareness Portal</p>
   </footer>
+  <script>
+    const menuToggle = document.getElementById("menuToggle");
+    const topNav = document.getElementById("topNav");
+
+    if (menuToggle && topNav) {
+      menuToggle.addEventListener("click", () => {
+        const isOpen = topNav.classList.toggle("is-open");
+        menuToggle.setAttribute("aria-expanded", String(isOpen));
+      });
+    }
+  </script>
 </body>
 </html>
