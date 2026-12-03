@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Legal Aid Eligibility Checker</title>
+</head>
+<body>
+  <main>
+    <h1>Free Legal Aid Eligibility Checker</h1>
+    <form id="eligibility-form">
+      <label for="applicant-category">Category</label>
+      <select id="applicant-category">
+        <option value="general">General / Other citizen</option>
+        <option value="woman">Woman citizen</option>
+        <option value="child">Child (under 18 years)</option>
+        <option value="sc_st">Scheduled Caste (SC) / Scheduled Tribe (ST)</option>
+        <option value="disabled">Person with disability</option>
+        <option value="senior">Senior citizen</option>
+      </select>
+
+      <label for="annual-income">Annual Family Income (₹)</label>
+      <input
+        type="number"
+        id="annual-income"
+        min="0"
+        placeholder="e.g., 180000"
+      />
+
+      <button type="submit">Check Eligibility</button>
+    </form>
+
+    <div id="eligibility-result"></div>
+  </main>
+
+  <script type="module">
+    import { initEligibilityChecker } from "../js/eligibility.js";
+    initEligibilityChecker();
+  </script>
+</body>
+</html>
