@@ -1,38 +1,52 @@
-[
-  {
-    "id": 1,
-    "category": "Cybercrime",
-    "title": "National Cyber Crime Helpline",
-    "number": "1930",
-    "availability": "24x7",
-    "description": "Report online financial fraud, UPI scams, and cyber harassment immediately.",
-    "portal": "https://cybercrime.gov.in"
-  },
-  {
-    "id": 2,
-    "category": "Legal Aid",
-    "title": "NALSA Free Legal Aid Helpline",
-    "number": "15100",
-    "availability": "24x7",
-    "description": "Free legal representation and advice for eligible citizens under the Legal Services Authorities Act.",
-    "portal": "https://nalsa.gov.in"
-  },
-  {
-    "id": 3,
-    "category": "Women & Child",
-    "title": "National Commission for Women (NCW)",
-    "number": "7827170170",
-    "availability": "24x7",
-    "description": "Support and legal assistance for women facing domestic violence or workplace harassment.",
-    "portal": "http://ncw.nic.in"
-  },
-  {
-    "id": 4,
-    "category": "Consumer",
-    "title": "National Consumer Helpline (NCH)",
-    "number": "1915",
-    "availability": "Mon–Sat (8 AM – 8 PM)",
-    "description": "File complaints regarding defective goods, unfair trade practices, and service deficiencies.",
-    "portal": "https://consumerhelpline.gov.in"
-  }
-]
+{
+  "rights": [
+    {
+      "id": "cybercrime-basics",
+      "category": "Cybercrime",
+      "title": "Online & Financial Cyber Fraud",
+      "summary": "Steps to take if money is lost in UPI, bank, or online scams, or if facing online harassment.",
+      "steps": [
+        "Report immediately on helpline 1930 or the national cybercrime portal.",
+        "Save screenshots, transaction IDs, phone numbers, and chat logs.",
+        "Inform your bank branch right away to flag suspicious transfers."
+      ]
+    },
+    {
+      "id": "consumer-protection",
+      "category": "Consumer",
+      "title": "Consumer Rights & Defective Goods/Services",
+      "summary": "Protection when buying faulty products, unfair trade practices, or deficient services.",
+      "steps": [
+        "Keep bills, invoices, warranties, and written communication.",
+        "Raise a formal complaint with the seller or service provider first.",
+        "Escalate via consumer helpline or consumer commission if unresolved."
+      ]
+    }
+  ],
+  "helplines": [
+    {
+      "id": "emergency-112",
+      "name": "Emergency Response Support System",
+      "number": "112",
+      "category": "Emergency",
+      "availability": "24x7",
+      "notes": "Unified helpline for police, fire, and medical emergencies."
+    },
+    {
+      "id": "cyber-1930",
+      "name": "National Cyber Crime Helpline",
+      "number": "1930",
+      "category": "Cybercrime",
+      "availability": "24x7",
+      "notes": "For reporting financial cyber fraud promptly."
+    },
+    {
+      "id": "women-1091",
+      "name": "Women Helpline",
+      "number": "1091",
+      "category": "Women & Child Safety",
+      "availability": "24x7",
+      "notes": "Support and assistance for women in distress."
+    }
+  ]
+}
