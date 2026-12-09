@@ -1,41 +1,98 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <link rel="stylesheet" href="../css/style.css" />
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Helplines Directory - Legal Aid Portal</title>
+  <title>Verified Helplines &amp; Legal Aid | Legal Aid Portal</title>
+  <link rel="stylesheet" href="../css/style.css" />
 </head>
 <body>
-  <main>
-    <nav class="top-nav">
-  <a href="../index.html">Home</a>
-  <a href="./helplines.html">Helplines Directory</a>
-  <a href="./eligibility.html">Eligibility Checker</a>
-</nav>
-    <h1>Verified Legal & Emergency Helplines</h1>
-    <!-- Search & Category Controls -->
-    <div>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Primary Navigation">
+      <a href="../index.html" class="brand-logo">Legal Aid Portal</a>
+      <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="rights.html">Rights</a></li>
+        <li><a href="helplines.html" aria-current="page">Helplines</a></li>
+        <li><a href="eligibility.html">Eligibility</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="page-intro">
+      <h1>Verified Helplines &amp; Free Legal Aid Directory</h1>
+      <p>
+        Quick access to national emergency numbers, cyber fraud reporting, safety helplines, and
+        free legal aid institutions in India.
+      </p>
+    </section>
+
+    <section class="helpline-controls" aria-label="Search and Filter Helplines">
+      <label for="search-input">Search Helpline:</label>
       <input
-        type="text"
+        type="search"
         id="search-input"
-        placeholder="Search by helpline name, issue, or number..."
+        placeholder="Search by name, number (e.g., 1930, 15100), or category..."
       />
 
-      <div id="category-filters">
-        <button type="button" class="filter-btn active" data-category="All">All</button>
-        <button type="button" class="filter-btn" data-category="Cybercrime">Cybercrime</button>
-        <button type="button" class="filter-btn" data-category="Legal Aid">Legal Aid</button>
-        <button type="button" class="filter-btn" data-category="Women & Child">Women & Child</button>
-        <button type="button" class="filter-btn" data-category="Consumer">Consumer</button>
+      <div class="filter-buttons" role="group" aria-label="Filter by category">
+        <button type="button" class="filter-btn active" data-filter="All">All</button>
+        <button type="button" class="filter-btn" data-filter="Emergency">Emergency</button>
+        <button type="button" class="filter-btn" data-filter="Cybercrime">Cybercrime</button>
+        <button type="button" class="filter-btn" data-filter="Women & Child Safety">Women &amp; Child</button>
+        <button type="button" class="filter-btn" data-filter="Consumer">Consumer</button>
+        <button type="button" class="filter-btn" data-filter="Legal Aid">Legal Aid</button>
       </div>
-    </div>
 
-    <!-- Status & Cards Container -->
-    <p id="results-count"></p>
-    <div id="helpline-container"></div>
+      <p id="results-count" aria-live="polite"></p>
+    </section>
+
+    <section class="helplines-section" aria-labelledby="emergency-heading">
+      <h2 id="emergency-heading">National Emergency &amp; Support Numbers</h2>
+      <div id="helpline-container" class="aid-grid">
+        <noscript>
+          <p>Enable JavaScript to search and filter helplines, or call 112 (Emergency), 1930 (Cybercrime), 1091 (Women), 1098 (Childline), 1915 (Consumer), or 15100 (NALSA).</p>
+        </noscript>
+      </div>
+    </section>
+
+    <section class="legal-aid-section" aria-labelledby="legal-aid-heading">
+      <h2 id="legal-aid-heading">How Free Legal Aid Institutions Work</h2>
+      <div class="aid-grid">
+        <article class="aid-card" data-category="Legal Aid">
+          <h3>NALSA (National Legal Services Authority)</h3>
+          <p>
+            Coordinates free legal representation, legal awareness, and Lok Adalats for eligible
+            citizens under the Legal Services Authorities Act, 1987.
+          </p>
+          <ul>
+            <li><strong>Toll-Free Helpline:</strong> <a href="tel:15100">15100</a></li>
+            <li><strong>Official Portal:</strong> <a href="https://nalsa.gov.in/" target="_blank" rel="noopener noreferrer">nalsa.gov.in</a></li>
+          </ul>
+        </article>
+
+        <article class="aid-card" data-category="Legal Aid">
+          <h3>State &amp; District Legal Services Authorities (SLSA / DLSA)</h3>
+          <p>
+            Visit your local District Court Legal Services Clinic, State Legal Services Authority,
+            or Taluk Legal Services Committee for free panel advocate assignment and legal drafting help.
+          </p>
+          <ul>
+            <li><strong>Next Step:</strong> Check if you qualify on the <a href="eligibility.html">Eligibility Checker</a>.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
   </main>
 
-  <script src="../js/app.js"></script>
+  <footer class="site-footer">
+    <p>
+      Informational awareness only — verify local state helpline extensions if needed. In life-threatening emergencies, call <strong>112</strong> immediately.
+    </p>
+  </footer>
+
+  <script src="../js/app.js" defer></script>
 </body>
 </html>

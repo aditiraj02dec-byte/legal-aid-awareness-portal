@@ -1,38 +1,132 @@
-[
-  {
-    "id": 1,
-    "category": "Cybercrime",
-    "title": "National Cyber Crime Helpline",
-    "number": "1930",
-    "availability": "24x7",
-    "description": "Report online financial fraud, UPI scams, and cyber harassment immediately.",
-    "portal": "https://cybercrime.gov.in"
-  },
-  {
-    "id": 2,
-    "category": "Legal Aid",
-    "title": "NALSA Free Legal Aid Helpline",
-    "number": "15100",
-    "availability": "24x7",
-    "description": "Free legal representation and advice for eligible citizens under the Legal Services Authorities Act.",
-    "portal": "https://nalsa.gov.in"
-  },
-  {
-    "id": 3,
-    "category": "Women & Child",
-    "title": "National Commission for Women (NCW)",
-    "number": "7827170170",
-    "availability": "24x7",
-    "description": "Support and legal assistance for women facing domestic violence or workplace harassment.",
-    "portal": "http://ncw.nic.in"
-  },
-  {
-    "id": 4,
-    "category": "Consumer",
-    "title": "National Consumer Helpline (NCH)",
-    "number": "1915",
-    "availability": "Mon–Sat (8 AM – 8 PM)",
-    "description": "File complaints regarding defective goods, unfair trade practices, and service deficiencies.",
-    "portal": "https://consumerhelpline.gov.in"
-  }
-]
+{
+  "disclaimer": "Informational public awareness only. This portal does not provide formal legal advice or create an advocate-client relationship.",
+  "rights": [
+    {
+      "id": "consumer-rights",
+      "category": "Consumer",
+      "title": "Consumer Rights & Defective Goods/Services",
+      "summary": "Protection against defective products, unfair trade practices, overcharging, or deficient services.",
+      "steps": [
+        "Keep bills, invoices, warranty cards, payment receipts, and written chats/emails.",
+        "Raise a formal written complaint with the seller or service provider first.",
+        "Escalate via the National Consumer Helpline (1915 / consumerhelpline.gov.in) or Consumer Commission if unresolved."
+      ]
+    },
+    {
+      "id": "cybercrime-basics",
+      "category": "Cybercrime",
+      "title": "Online & Financial Cyber Fraud",
+      "summary": "Immediate steps if money is lost in UPI, banking, or online scams, or if facing online impersonation and harassment.",
+      "steps": [
+        "Report immediately on helpline 1930 or at cybercrime.gov.in to help freeze disputed funds early.",
+        "Save screenshots, UTR/transaction IDs, phone numbers, URLs, and bank/UPI statements.",
+        "Inform your bank branch or card/payment provider right away and keep your acknowledgement number."
+      ]
+    },
+    {
+      "id": "labour-rights",
+      "category": "Labour",
+      "title": "Workplace & Labour Rights",
+      "summary": "Basic protections regarding fair wages, timely payment, workplace safety, and unlawful deductions depending on employment terms and applicable laws.",
+      "steps": [
+        "Preserve appointment letters, salary slips, attendance/work records, and relevant messages.",
+        "Raise the concern formally in writing with HR or management if safe to do so.",
+        "Contact a District Legal Services Authority (DLSA), helpline 15100, or labour authority for guidance."
+      ]
+    },
+    {
+      "id": "women-child-safety",
+      "category": "Women & Child Safety",
+      "title": "Safety & Protection Support",
+      "summary": "Urgent safety response and legal aid support for women and children facing distress, harassment, abuse, or unsafe conditions.",
+      "steps": [
+        "In immediate danger, call 112, Women Helpline 1091, or Childline 1098 right away.",
+        "Keep messages, call logs, incident details, or medical records safely without tampering.",
+        "Reach out to NALSA (15100) or the nearest SLSA/DLSA for free legal guidance and assistance."
+      ]
+    },
+    {
+      "id": "rti-basics",
+      "category": "RTI",
+      "title": "Right to Information (RTI)",
+      "summary": "Citizens can request official records and public information from government bodies to promote transparency and accountability.",
+      "steps": [
+        "Draft a clear, specific request for records or information rather than broad opinions or hypothetical questions.",
+        "Submit through the official RTI portal or to the concerned Public Information Officer (PIO) with the prescribed fee/exemption proof.",
+        "Save the registration or diary number to track the response within statutory timelines."
+      ]
+    }
+  ],
+  "helplines": [
+    {
+      "id": "emergency-112",
+      "name": "Emergency Response Support System (ERSS)",
+      "title": "Emergency Response Support System (ERSS)",
+      "number": "112",
+      "category": "Emergency",
+      "availability": "24x7",
+      "notes": "Single national emergency number for immediate police, fire, or medical assistance across India.",
+      "portal": "https://112.gov.in/"
+    },
+    {
+      "id": "cyber-1930",
+      "name": "National Cyber Crime Helpline",
+      "title": "National Cyber Crime Helpline",
+      "number": "1930",
+      "category": "Cybercrime",
+      "availability": "24x7",
+      "notes": "Report financial cyber fraud (UPI, bank, card scams) promptly and register on cybercrime.gov.in.",
+      "portal": "https://cybercrime.gov.in/"
+    },
+    {
+      "id": "women-1091",
+      "name": "Women Helpline",
+      "title": "Women Helpline",
+      "number": "1091",
+      "category": "Women & Child Safety",
+      "availability": "24x7",
+      "notes": "Support and assistance for women in distress.",
+      "portal": "https://nalsa.gov.in/womens-assistance/"
+    },
+    {
+      "id": "childline-1098",
+      "name": "Childline India",
+      "title": "Childline India",
+      "number": "1098",
+      "category": "Women & Child Safety",
+      "availability": "24x7",
+      "notes": "Emergency support and protection assistance for children in need of care or protection.",
+      "portal": "https://nalsa.gov.in/"
+    },
+    {
+      "id": "consumer-1915",
+      "name": "National Consumer Helpline",
+      "title": "National Consumer Helpline",
+      "number": "1915",
+      "category": "Consumer",
+      "availability": "08:00 AM – 08:00 PM (except national holidays)",
+      "notes": "Consumer grievance registration and guidance for defective goods or unfair trade practices (also reachable via 1800-11-4000).",
+      "portal": "https://consumerhelpline.gov.in/"
+    },
+    {
+      "id": "nalsa-15100",
+      "name": "NALSA Toll-Free Legal Aid Helpline",
+      "title": "NALSA Toll-Free Legal Aid Helpline",
+      "number": "15100",
+      "category": "Legal Aid",
+      "availability": "Legal services guidance & SLSA/DLSA routing",
+      "notes": "National Legal Services Authority helpline for free legal advice, panel advocate guidance, and legal aid info.",
+      "portal": "https://nalsa.gov.in/"
+    },
+    {
+      "id": "slsa-dlsa",
+      "name": "State & District Legal Services Authorities (SLSA / DLSA)",
+      "title": "State & District Legal Services Authorities (SLSA / DLSA)",
+      "number": "15100",
+      "category": "Legal Aid",
+      "availability": "Court / Legal Services Working Hours",
+      "notes": "Visit your local District Court Legal Services Clinic, SLSA, DLSA, or Taluk Legal Services Committee for free legal aid.",
+      "portal": "https://nalsa.gov.in/"
+    }
+  ]
+}
