@@ -14,6 +14,7 @@
         <li><a href="../index.html">Home</a></li>
         <li><a href="rights.html">Rights</a></li>
         <li><a href="helplines.html" aria-current="page">Helplines</a></li>
+        <li><a href="eligibility.html">Eligibility</a></li>
         <li><a href="faq.html">FAQ</a></li>
       </ul>
     </nav>
@@ -29,87 +30,45 @@
     </section>
 
     <section class="helpline-controls" aria-label="Search and Filter Helplines">
-      <label for="helpline-search">Search Helpline:</label>
+      <label for="search-input">Search Helpline:</label>
       <input
         type="search"
-        id="helpline-search"
-        placeholder="Search by name, number (e.g., 1930), or category..."
+        id="search-input"
+        placeholder="Search by name, number (e.g., 1930, 15100), or category..."
       />
 
       <div class="filter-buttons" role="group" aria-label="Filter by category">
-        <button type="button" data-filter="all" class="active">All</button>
-        <button type="button" data-filter="Emergency">Emergency</button>
-        <button type="button" data-filter="Cybercrime">Cybercrime</button>
-        <button type="button" data-filter="Women & Child Safety">Women &amp; Child</button>
-        <button type="button" data-filter="Legal Aid">Legal Aid</button>
+        <button type="button" class="filter-btn active" data-filter="All">All</button>
+        <button type="button" class="filter-btn" data-filter="Emergency">Emergency</button>
+        <button type="button" class="filter-btn" data-filter="Cybercrime">Cybercrime</button>
+        <button type="button" class="filter-btn" data-filter="Women & Child Safety">Women &amp; Child</button>
+        <button type="button" class="filter-btn" data-filter="Consumer">Consumer</button>
+        <button type="button" class="filter-btn" data-filter="Legal Aid">Legal Aid</button>
       </div>
+
+      <p id="results-count" aria-live="polite"></p>
     </section>
 
     <section class="helplines-section" aria-labelledby="emergency-heading">
       <h2 id="emergency-heading">National Emergency &amp; Support Numbers</h2>
-      <div class="table-wrapper">
-        <table id="helplines-table">
-          <thead>
-            <tr>
-              <th>Service / Authority</th>
-              <th>Helpline Number</th>
-              <th>Category</th>
-              <th>Availability</th>
-              <th>When to Contact</th>
-            </tr>
-          </thead>
-          <tbody id="helplines-list">
-            <tr data-category="Emergency">
-              <td><strong>National Emergency Number</strong></td>
-              <td><a href="tel:112">112</a></td>
-              <td>Emergency</td>
-              <td>24x7</td>
-              <td>Immediate police, fire, or medical emergency assistance across India.</td>
-            </tr>
-            <tr data-category="Cybercrime">
-              <td><strong>National Cyber Crime Helpline</strong></td>
-              <td><a href="tel:1930">1930</a></td>
-              <td>Cybercrime</td>
-              <td>24x7</td>
-              <td>Report online financial fraud (UPI, banking, card scams) immediately.</td>
-            </tr>
-            <tr data-category="Women & Child Safety">
-              <td><strong>Women Helpline</strong></td>
-              <td><a href="tel:1091">1091</a></td>
-              <td>Women &amp; Child Safety</td>
-              <td>24x7</td>
-              <td>Urgent support and assistance for women in distress.</td>
-            </tr>
-            <tr data-category="Women & Child Safety">
-              <td><strong>Childline India</strong></td>
-              <td><a href="tel:1098">1098</a></td>
-              <td>Women &amp; Child Safety</td>
-              <td>24x7</td>
-              <td>Emergency care and protection for children in need of assistance.</td>
-            </tr>
-            <tr data-category="Consumer">
-              <td><strong>National Consumer Helpline</strong></td>
-              <td><a href="tel:1915">1915</a></td>
-              <td>Consumer</td>
-              <td>Working Hours</td>
-              <td>Guidance and grievance registration for defective goods or unfair trade.</td>
-            </tr>
-          </tbody>
-        </table>
+      <div id="helpline-container" class="aid-grid">
+        <noscript>
+          <p>Enable JavaScript to search and filter helplines, or call 112 (Emergency), 1930 (Cybercrime), 1091 (Women), 1098 (Childline), 1915 (Consumer), or 15100 (NALSA).</p>
+        </noscript>
       </div>
     </section>
 
     <section class="legal-aid-section" aria-labelledby="legal-aid-heading">
-      <h2 id="legal-aid-heading">Free Legal Aid Institutions</h2>
+      <h2 id="legal-aid-heading">How Free Legal Aid Institutions Work</h2>
       <div class="aid-grid">
         <article class="aid-card" data-category="Legal Aid">
           <h3>NALSA (National Legal Services Authority)</h3>
           <p>
-            Provides free legal representation and advice to eligible citizens under the Legal
-            Services Authorities Act.
+            Coordinates free legal representation, legal awareness, and Lok Adalats for eligible
+            citizens under the Legal Services Authorities Act, 1987.
           </p>
           <ul>
-            <li><strong>Helpline:</strong> <a href="tel:15100">15100</a></li>
+            <li><strong>Toll-Free Helpline:</strong> <a href="tel:15100">15100</a></li>
             <li><strong>Official Portal:</strong> <a href="https://nalsa.gov.in/" target="_blank" rel="noopener noreferrer">nalsa.gov.in</a></li>
           </ul>
         </article>
@@ -117,11 +76,11 @@
         <article class="aid-card" data-category="Legal Aid">
           <h3>State &amp; District Legal Services Authorities (SLSA / DLSA)</h3>
           <p>
-            Visit your local District Court Legal Services Clinic or State Legal Services Authority
-            for free lawyer assignment, Lok Adalat settlement, and legal drafting help.
+            Visit your local District Court Legal Services Clinic, State Legal Services Authority,
+            or Taluk Legal Services Committee for free panel advocate assignment and legal drafting help.
           </p>
           <ul>
-            <li><strong>Access:</strong> Available at High Courts, District Courts, and Taluka Legal Services Committees.</li>
+            <li><strong>Next Step:</strong> Check if you qualify on the <a href="eligibility.html">Eligibility Checker</a>.</li>
           </ul>
         </article>
       </div>
@@ -130,7 +89,7 @@
 
   <footer class="site-footer">
     <p>
-      Verify local state helpline extensions if needed. In life-threatening situations, always call 112 first.
+      Informational awareness only — verify local state helpline extensions if needed. In life-threatening emergencies, call <strong>112</strong> immediately.
     </p>
   </footer>
 
